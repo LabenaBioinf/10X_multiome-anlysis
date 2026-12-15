@@ -88,6 +88,7 @@ gene-panel tables that some scripts read (not included).
 | Tables S5d, S5f, S6c | `scripts/ambient/soupx_pseudobulk.R` (`.sb`), `soupx_concordance.py`, `soupx_text_numbers.py` | SoupX 1.6.2 ambient-RNA correction on the unfiltered Cell Ranger ARC matrices; reruns the pseudobulk models on the corrected counts; log2 fold-change concordance and the numbers cited in the text |
 | Figure 6, Table S8e | `scripts/rev/gdt_chromvar.R` (`.sb`) | chromVAR deviations (35 cisBP motifs and their families) on the ATAC pseudobulk (≥ 20 nuclei per sample); limma `~ patient + condition`; BH within population |
 | Figure 6 (naive and regulatory cells), Table S8f | `scripts/rev/chromvar_naive_extension.R` (`.sb`) | the same analysis in naive CD4⁺, naive CD8⁺, naive B and regulatory T cells; pre-declaration in `docs/` |
+| Figure 6 (STAT3 row), STAT3 rows of Tables S8e and S8f | `scripts/rev/chromvar_stat3.R` (`.sb`) | the same analysis with the STAT3 motif added to the motif set (36 motifs, same peaks, seed, background and model; STAT1 and STAT4 deviations identical). Also writes per-sample STAT1, STAT3 and STAT4 deviation z (Figure 6 source data) |
 | Table S8g | `scripts/rev/chromvar_depth_sensitivity.R` (`.sb`) | sequencing-depth sensitivity: bias-corrected deviations and equal-depth binomial thinning (five seeds), same peaks, motifs, model and FDR families |
 | Tables S8a–b, Supplementary Figures S4–S5 | `scripts/rev/figr_differential_edges.R` (`.sb`) | FigR in CD8⁺ TEM and γδ T cells, flare and remission nuclei analysed together; k-NN smoothing within library; motif-supported TF–DORC pairs; flare–remission difference tested by exact within-patient permutation |
 | Table S8d | `scripts/rev/figr_module_test.R` (`.sb`), `figr_module_test_minlib.R` (`figr_module_test_min20.sb`) | transcription factor module tests with per-patient estimates |
@@ -100,7 +101,7 @@ gene-panel tables that some scripts read (not included).
 ```
 SC_GEX-ATAC.R
  ├─ a6_composition_check → composition_sensitivity_each20
- ├─ object_level_checks → gdt_chromvar → chromvar_naive_extension → chromvar_depth_sensitivity
+ ├─ object_level_checks → gdt_chromvar → chromvar_naive_extension → chromvar_stat3 → chromvar_depth_sensitivity
  ├─ seq_depth
  ├─ pseudobulk_edgeR → pseudobulk_followup, pseudobulk_designfilter*
  │                  └─ ambient/soupx_pseudobulk
