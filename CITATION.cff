@@ -3,7 +3,7 @@ message: "If you use this code, please cite the article below."
 title: "Analysis code: Interferon-linked transcription and chromatin accessibility extend to naive T cells in multisystem inflammatory syndrome in children"
 version: "2.2"
 license: MIT
-# Concept DOI (all versions). Release v2.2 (version DOI assigned by Zenodo on release)
+# Concept DOI (all versions). The article cites release v2.2: 10.5281/zenodo.25398670
 doi: "10.5281/zenodo.24120695"
 authors:
   - {family-names: "Jenko Bizjan", given-names: "Barbara"}

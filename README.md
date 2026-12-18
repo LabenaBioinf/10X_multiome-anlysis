@@ -17,7 +17,7 @@ population (pseudobulk) and compared with paired designs.
 |---|---|
 | Companion repository | [CISLD/MISC-bulk-cytokines-exome](https://github.com/CISLD/MISC-bulk-cytokines-exome): whole-blood RNA-seq, plasma cytokines, exome and HLA typing, public cohorts and **all figure scripts** |
 | Data | Processed single-nucleus data: GEO [GSE301727](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE301727). No data are included in this repository |
-| Archive | Zenodo, all versions: [10.5281/zenodo.24120695](https://doi.org/10.5281/zenodo.24120695). The code used in the article is release **v2.2** |
+| Archive | Zenodo, all versions: [10.5281/zenodo.24120695](https://doi.org/10.5281/zenodo.24120695). The code used in the article is release **v2.2**: [10.5281/zenodo.25398670](https://doi.org/10.5281/zenodo.25398670) |
 | Licence | MIT |
 
 ## Workflow
@@ -136,5 +136,5 @@ article's Methods.
 ## Licence and citation
 
 MIT licence (see `LICENSE`). If you use this code, please cite the article (see `CITATION.cff`).
-The code used in the article is release v2.2, archived on Zenodo
+The code used in the article is release v2.2, archived on Zenodo at https://doi.org/10.5281/zenodo.25398670
 (all versions: https://doi.org/10.5281/zenodo.24120695).
