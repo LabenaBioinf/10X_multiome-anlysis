@@ -1,0 +1,21 @@
+#!/bin/bash
+#SBATCH --job-name=misc_chromvar_depth36
+#SBATCH --partition=cpu
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=64G
+#SBATCH --time=06:00:00
+#SBATCH --output=logs/%x_%j.out
+#SBATCH --error=logs/%x_%j.err
+# Supplementary Table S8g, 36-motif version (STAT1, STAT3 and STAT4 corrected together).
+# Input: results/object_level (ATAC pseudobulk from object_level_checks.R). The reproduction check reads
+# results/chromvar_stat3_20261213, so run chromvar_stat3.sb first.
+set -euo pipefail
+WORKDIR=/path/to/workdir
+# container cache/tmp settings go here
+export APPTAINER_BIND="/path/to/FigR"
+PROJ="$WORKDIR"
+echo "job $SLURM_JOB_ID on $(hostname), started $(date -Is)"
+apptainer exec /path/to/FigR/SC_GEX-ATAC.sif \
+    Rscript "$PROJ/scripts/rev/chromvar_depth_36motif.R" \
+            "$PROJ/results/object_level" "$PROJ/results/chromvar_depth_36motif"
+echo "finished $(date -Is)"
